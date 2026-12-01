@@ -7,8 +7,6 @@
   <a href="https://francocazal.com"><img src="https://img.shields.io/badge/portfolio-francocazal.com-58A6FF?style=flat-square&logo=safari&logoColor=white&labelColor=0d1117" alt="portfolio: francocazal.com" /></a>
   <a href="https://www.linkedin.com/in/francocazal/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:contact@francocazal.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://cal.com/francocazal"><img src="https://img.shields.io/badge/book_a_call-cal.com-292929?style=flat-square&logo=googlecalendar&logoColor=white" alt="Book a call on cal.com" /></a>
-  <a href="https://francocazal.com/Franco_Cazal_AI_Engineer.pdf"><img src="https://img.shields.io/badge/CV-PDF-56D364?style=flat-square&logo=readdotcv&logoColor=white&labelColor=0d1117" alt="CV (PDF)" /></a>
 </p>
 
 ---
