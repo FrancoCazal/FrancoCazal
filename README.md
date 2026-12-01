@@ -15,7 +15,7 @@
 - AI agents and RAG systems in production: LangGraph, pgvector, evals and human checkpoints 🤖
 - Python backends with Django and FastAPI, and AWS infrastructure as code with Terraform ☁️
 - Freelance builds for clients in Latin America, Dec 2023 – Nov 2026 🤝
-- AWS Certified Solutions Architect – Associate · Diploma in Machine Learning & Deep Learning (FIUNA) 🎓
+- AWS Certified Solutions Architect – Associate · Diploma in Applied Machine Learning & Deep Learning (FIUNA) 🎓
 - Outside coding: music, writing and psychology 🎬
 
 ---
