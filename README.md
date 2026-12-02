@@ -12,6 +12,7 @@
 ---
 
 ### About
+- 3 years of professional experience, and 4+ years programming, since 2022 💻
 - AI agents and RAG systems in production: LangGraph, pgvector, evals and human checkpoints 🤖
 - Python backends with Django and FastAPI, and AWS infrastructure as code with Terraform ☁️
 - Freelance builds for clients in Latin America, Dec 2023 – Nov 2026 🤝
